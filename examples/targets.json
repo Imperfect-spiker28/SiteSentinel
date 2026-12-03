@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Anwin Portfolio",
+    "url": "https://www.anwincm.dev/",
+    "expected_status": 200,
+    "timeout_s": 5.0,
+    "warn_ms": 1500
+  }
+]
