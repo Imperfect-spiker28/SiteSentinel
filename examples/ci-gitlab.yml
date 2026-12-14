@@ -1,0 +1,5 @@
+test-sitesentinel:
+  image: python:3.11
+  script:
+    - pip install -e . pytest
+    - pytest -q
