@@ -1,0 +1,7 @@
+image: python:3.11
+pipelines:
+  default:
+    - step:
+        script:
+          - pip install -e . pytest
+          - pytest -q
