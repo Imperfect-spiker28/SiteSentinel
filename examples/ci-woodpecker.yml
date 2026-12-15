@@ -1,0 +1,6 @@
+steps:
+  test:
+    image: python:3.11
+    commands:
+      - pip install -e . pytest
+      - pytest -q
