@@ -1,0 +1,10 @@
+version: v1.0
+name: SiteSentinel
+blocks:
+  - name: Test
+    task:
+      jobs:
+        - name: pytest
+          commands:
+            - pip install -e . pytest
+            - pytest -q
