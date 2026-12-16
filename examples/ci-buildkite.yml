@@ -1,0 +1,3 @@
+steps:
+  - label: ':python: SiteSentinel'
+    command: 'pip install -e . pytest && pytest -q'
